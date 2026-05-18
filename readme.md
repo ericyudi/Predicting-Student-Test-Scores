@@ -234,8 +234,3 @@ As predições são arredondadas para 1 casa decimal e exportadas no formato exi
 
 ---
 
-## 📎 Referências
-
-- [Notebook no Kaggle](https://www.kaggle.com/code/ericemerich/xgbregressor-simple-eda/notebook)
-- [Competição: Playground Series S6E1](https://www.kaggle.com/competitions/playground-series-s6e1)
-- [Documentação XGBoost](https://xgboost.readthedocs.io/)
